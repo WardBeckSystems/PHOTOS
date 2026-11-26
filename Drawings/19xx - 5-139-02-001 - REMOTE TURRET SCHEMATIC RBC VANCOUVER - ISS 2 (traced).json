@@ -1,0 +1,91 @@
+{
+ "drawing": "PHOTOS/Drawings/19xx - 5-139-02-001 - REMOTE TURRET SCHEMATIC RBC VANCOUVER - ISS 2.jpg",
+ "version": 1,
+ "trace": "_traces/f3e78efee0744fc4.svg",
+ "sheet": {
+  "number": "B 5-139-02-001",
+  "title": "REMOTE TURRET / SCHEMATIC / RBC VANCOUVER",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 270,
+  "px": [512, 2000],
+  "mm": [110.5, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [-0.1, 0.0, 110.5, 288.7],
+ "outlines": {
+  "line": {"rings": 121, "straight": {"n": 1480, "mm": 3019.8}, "curved": {"n": 247, "mm": 370.2}},
+  "text": {"rings": 62, "straight": {"n": 448, "mm": 534.8}, "curved": {"n": 120, "mm": 182.4}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 674, "straight": {"n": 795, "mm": 1579.2}, "curved": {"n": 79, "mm": 79.8}},
+   "text": {"paths": 308, "straight": {"n": 431, "mm": 354.6}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 18,
+  "orientation": {"horizontal": {"n": 335, "mm": 851.0}, "vertical": {"n": 269, "mm": 549.2}, "diagonal": {"n": 622, "mm": 533.6}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [45.4, 13.1], "r": 2.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [30.6, 193.4], "r": 2.1, "kind": "arc", "span": 100, "from": ["centre line"], "start": 1},
+  {"c": [45.3, 13.3], "r": 2.1, "kind": "circle", "span": 297, "from": ["centre line"]},
+  {"c": [86.9, 229.7], "r": 1.7, "kind": "arc", "span": 147, "from": ["centre line"], "start": 164},
+  {"c": [31.6, 12.2], "r": 1.6, "kind": "arc", "span": 220, "from": ["centre line"], "start": 66},
+  {"c": [70.5, 50.3], "r": 1.3, "kind": "arc", "span": 153, "from": ["centre line"], "start": 208},
+  {"c": [30.8, 14.3], "r": 1.3, "kind": "arc", "span": 152, "from": ["centre line"], "start": 129},
+  {"c": [2.5, 126.6], "r": 1.3, "kind": "arc", "span": 130, "from": ["centre line"], "start": 286},
+  {"c": [57.4, 212.9], "r": 1.1, "kind": "arc", "span": 200, "from": ["centre line"], "start": 325},
+  {"c": [81.2, 50.2], "r": 1.1, "kind": "circle", "span": 270, "from": ["centre line"]},
+  {"c": [10.2, 50.2], "r": 1.1, "kind": "arc", "span": 232, "from": ["centre line"], "start": 212},
+  {"c": [52.8, 50.2], "r": 1.1, "kind": "arc", "span": 150, "from": ["centre line"], "start": 43},
+  {"c": [73.1, 205.3], "r": 1.0, "kind": "arc", "span": 233, "from": ["centre line"], "start": 302},
+  {"c": [66.2, 212.6], "r": 0.9, "kind": "arc", "span": 191, "from": ["centre line"], "start": 321},
+  {"c": [13.8, 185.0], "r": 0.9, "kind": "arc", "span": 177, "from": ["centre line"], "start": 102},
+  {"c": [42.9, 231.1], "r": 0.9, "kind": "arc", "span": 165, "from": ["centre line"], "start": 353},
+  {"c": [1.2, 130.5], "r": 0.9, "kind": "arc", "span": 219, "from": ["centre line"], "start": 257},
+  {"c": [8.2, 129.5], "r": 0.9, "kind": "arc", "span": 220, "from": ["centre line"], "start": 54},
+  {"c": [44.5, 111.3], "r": 0.8, "kind": "arc", "span": 206, "from": ["centre line"], "start": 317},
+  {"c": [2.8, 250.1], "r": 0.8, "kind": "arc", "span": 234, "from": ["centre line"], "start": 200},
+  {"c": [86.1, 13.6], "r": 0.7, "kind": "arc", "span": 205, "from": ["centre line"], "start": 346},
+  {"c": [89.0, 13.3], "r": 0.7, "kind": "arc", "span": 190, "from": ["centre line"], "start": 326}
+ ],
+ "boxes": [
+  {"mm": [68.7, 48.8, 72.5, 52.2], "w": 3.9, "h": 3.5, "from": "ring"},
+  {"mm": [27.6, 48.4, 32.0, 52.0], "w": 4.3, "h": 3.7, "from": "ring"},
+  {"mm": [32.6, 48.6, 36.5, 52.0], "w": 3.9, "h": 3.5, "from": "ring"},
+  {"mm": [13.8, 8.3, 81.3, 18.4], "w": 67.5, "h": 10.1, "from": "ring"},
+  {"mm": [81.8, 8.4, 92.8, 18.1], "w": 11.0, "h": 9.7, "from": "ring"},
+  {"mm": [93.6, 8.2, 103.6, 18.0], "w": 10.0, "h": 9.8, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 8,
+  "wire_runs": 99,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 134.1, "runs": 10, "ends": 5, "bbox": [0.2, 8.2, 103.8, 19.0], "labels": []},
+   {"mm": 111.4, "runs": 8, "ends": 5, "bbox": [76.2, 192.8, 96.9, 230.1], "labels": []},
+   {"mm": 32.4, "runs": 1, "ends": 2, "bbox": [0.0, 193.2, 32.4, 193.4], "labels": []},
+   {"mm": 31.7, "runs": 1, "ends": 2, "bbox": [0.2, 229.9, 32.0, 230.1], "labels": []},
+   {"mm": 25.7, "runs": 3, "ends": 2, "bbox": [16.4, 168.8, 32.2, 177.5], "labels": []},
+   {"mm": 23.3, "runs": 2, "ends": 2, "bbox": [76.0, 177.7, 86.4, 190.9], "labels": []},
+   {"mm": 22.7, "runs": 3, "ends": 2, "bbox": [17.5, 104.1, 31.7, 111.6], "labels": []},
+   {"mm": 9.7, "runs": 4, "ends": 2, "bbox": [19.4, 49.2, 22.5, 51.6], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic B 5-139-02-001, size B 110 × 432 mm, 512 × 2000 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–110 mm across, 0–289 mm up",
+  "- **Outlines:** line 121 rings, 1,480 straight (3,020 mm) / 247 curved (370 mm); text 62 rings, 448 straight (535 mm) / 120 curved (182 mm)",
+  "- **Centre lines:** 982 paths (18 closed); straight 1,934 mm, curved 79.8 mm; horizontal 851 mm, vertical 549 mm, diagonal 534 mm",
+  "- **Circles and arcs:** 3 circles, 19 arcs; largest r 2.5 @ (45.4, 13.1), r 2.1 @ (45.3, 13.3), r 1.1 @ (81.2, 50.2)",
+  "- **Closed boxes:** 6",
+  "- **Wiring (first pass):** 8 connected wire groups from 99 runs"
+ ]
+}

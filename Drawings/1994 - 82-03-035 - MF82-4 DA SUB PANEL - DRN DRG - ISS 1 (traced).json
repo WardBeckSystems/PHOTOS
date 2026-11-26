@@ -1,0 +1,109 @@
+{
+ "drawing": "PHOTOS/Drawings/1994 - 82-03-035 - MF82-4 DA SUB PANEL - DRN DRG - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/515f1edcda52baaa.svg",
+ "sheet": {
+  "number": "D 82-03-035",
+  "title": "MF82-4 DA / SUB PANEL",
+  "dtype": "03",
+  "type": "mechanical",
+  "size": "D",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1300],
+  "mm": [863.6, 561.3],
+  "mm_per_px": 0.4318
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 863.6, 561.3],
+ "outlines": {
+  "line": {"rings": 455, "straight": {"n": 2642, "mm": 13626.9}, "curved": {"n": 507, "mm": 1181.3}},
+  "text": {"rings": 187, "straight": {"n": 1177, "mm": 2410.8}, "curved": {"n": 353, "mm": 898.6}},
+  "tb": {"rings": 22, "straight": {"n": 173, "mm": 377.4}, "curved": {"n": 42, "mm": 106.8}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 2764, "straight": {"n": 3173, "mm": 7209.4}, "curved": {"n": 16, "mm": 23.5}},
+   "text": {"paths": 1271, "straight": {"n": 1570, "mm": 1699.5}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 326, "straight": {"n": 377, "mm": 851.9}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 129,
+  "orientation": {"horizontal": {"n": 1368, "mm": 5082.3}, "vertical": {"n": 1284, "mm": 1983.8}, "diagonal": {"n": 2468, "mm": 2694.7}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [750.8, 23.7], "r": 2.2, "kind": "arc", "span": 234, "from": ["centre line"], "start": 109},
+  {"c": [531.5, 323.2], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [695.0, 39.7], "r": 1.4, "kind": "arc", "span": 259, "from": ["centre line"], "start": 261},
+  {"c": [260.8, 418.4], "r": 1.3, "kind": "arc", "span": 196, "from": ["centre line"], "start": 197},
+  {"c": [578.6, 323.1], "r": 1.3, "kind": "arc", "span": 170, "from": ["centre line"], "start": 355}
+ ],
+ "boxes": [
+  {"mm": [588.5, 425.8, 591.8, 427.9], "w": 3.2, "h": 2.2, "from": "ring"},
+  {"mm": [601.9, 420.6, 605.4, 422.7], "w": 3.5, "h": 2.2, "from": "ring"},
+  {"mm": [175.3, 348.0, 513.0, 391.2], "w": 337.7, "h": 43.2, "from": "ring"},
+  {"mm": [585.1, 347.6, 602.8, 388.6], "w": 17.7, "h": 41.0, "from": "ring"},
+  {"mm": [133.9, 383.5, 136.1, 387.3], "w": 2.3, "h": 3.8, "from": "ring"},
+  {"mm": [180.1, 356.2, 253.0, 384.7], "w": 73.0, "h": 28.5, "from": "ring"},
+  {"mm": [260.8, 355.8, 333.8, 384.3], "w": 73.0, "h": 28.5, "from": "ring"},
+  {"mm": [342.0, 355.4, 414.5, 383.9], "w": 72.5, "h": 28.5, "from": "ring"},
+  {"mm": [422.7, 354.5, 495.3, 383.4], "w": 72.5, "h": 28.9, "from": "ring"},
+  {"mm": [122.6, 348.5, 127.2, 352.3], "w": 4.5, "h": 3.9, "from": "ring"},
+  {"mm": [133.9, 348.9, 136.0, 351.9], "w": 2.2, "h": 3.0, "from": "ring"},
+  {"mm": [542.8, 321.7, 545.0, 324.7], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [554.9, 321.7, 558.2, 324.7], "w": 3.3, "h": 3.0, "from": "ring"},
+  {"mm": [588.1, 321.3, 590.3, 324.7], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [219.4, 273.8, 221.5, 277.2], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [266.0, 273.8, 268.3, 276.8], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [260.4, 269.9, 262.6, 272.9], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [269.0, 269.9, 271.3, 272.9], "w": 2.3, "h": 3.0, "from": "ring"},
+  {"mm": [693.0, 54.4, 842.9, 73.0], "w": 149.8, "h": 18.6, "from": "ring", "words": ["WARD-BECK SYSTEMS", "WBS"], "in_title_block": true},
+  {"mm": [693.0, 48.8, 727.6, 54.8], "w": 34.5, "h": 6.0, "from": "ring", "in_title_block": true},
+  {"mm": [728.0, 28.9, 842.9, 54.8], "w": 114.9, "h": 25.9, "from": "ring", "words": ["MF82-4 DA", "SUB PANEL"]},
+  {"mm": [69.5, 50.1, 72.1, 53.1], "w": 2.6, "h": 3.0, "from": "ring"},
+  {"mm": [693.0, 42.7, 727.6, 48.4], "w": 34.5, "h": 5.6, "from": "ring"},
+  {"mm": [693.5, 43.9, 695.6, 47.5], "w": 2.2, "h": 3.6, "from": "ring"},
+  {"mm": [151.6, 41.0, 153.7, 43.6], "w": 2.2, "h": 2.6, "from": "ring"},
+  {"mm": [693.0, 36.3, 727.6, 42.3], "w": 34.5, "h": 6.0, "from": "ring"},
+  {"mm": [693.5, 37.9, 698.2, 41.0], "w": 4.7, "h": 3.1, "from": "ring"},
+  {"mm": [698.7, 37.6, 700.8, 41.0], "w": 2.2, "h": 3.5, "from": "ring"},
+  {"mm": [693.0, 29.8, 727.6, 35.8], "w": 34.5, "h": 6.0, "from": "ring"},
+  {"mm": [710.7, 23.3, 745.7, 29.4], "w": 35.0, "h": 6.0, "from": "ring"},
+  {"mm": [757.4, 16.4, 826.9, 28.9], "w": 69.5, "h": 12.5, "from": "ring", "words": ["82-03-035"]},
+  {"mm": [710.7, 16.8, 745.7, 22.9], "w": 35.0, "h": 6.0, "from": "ring", "words": ["CojeV48?"]}
+ ],
+ "text": {
+  "words": 20,
+  "lines": [
+   {"mm": [245.3, 323.9, 259.1, 327.2], "text": "Punc"},
+   {"mm": [301.4, 323.0, 316.5, 327.3], "text": "FLACES"},
+   {"mm": [228.9, 274.2, 244.0, 277.6], "text": "FCFRT"},
+   {"mm": [128.7, 228.0, 140.3, 232.3], "text": "0220"},
+   {"mm": [68.7, 85.9, 183.1, 93.6], "text": "MATERIAL: ALUM ALLOY 0.050 THICK:"},
+   {"mm": [68.7, 73.0, 109.7, 80.7], "text": "FINISH: SAND"},
+   {"mm": [93.3, 66.5, 189.6, 74.2], "text": "TEXTURED GREY TEXCOTE VNYL;"},
+   {"mm": [125.7, 73.0, 175.3, 80.7], "text": "GRIT AND PAINT"},
+   {"mm": [92.4, 60.0, 149.4, 67.7], "text": "(MEDIUM TEXTURE)"},
+   {"mm": [702.1, 58.7, 735.8, 67.4], "text": "WBS"},
+   {"mm": [749.6, 58.7, 838.1, 69.3], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [74.3, 45.3, 89.4, 49.7], "text": "RFVOVF"},
+   {"mm": [761.7, 41.5, 804.9, 49.1], "text": "MF82-4 DA"},
+   {"mm": [761.7, 32.8, 803.6, 41.5], "text": "SUB PANEL"},
+   {"mm": [694.8, 16.8, 735.4, 24.5], "text": "NTS CojeV48?"},
+   {"mm": [695.2, 24.6, 708.2, 28.9], "text": "SCKLE"},
+   {"mm": [770.3, 17.7, 814.4, 26.3], "text": "82-03-035"}
+  ]
+ },
+ "title_block": {"mm": [684.9, 47.6, 855.5, 80.8], "from": "title-block words (training set)", "text": ["WBS", "WARD-BECK SYSTEMS"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** mechanical D 82-03-035, size D 864 × 561 mm, 2000 × 1300 px traced (0.432 mm/px)",
+  "- **Ink extent:** 0–864 mm across, 0–561 mm up",
+  "- **Outlines:** line 455 rings, 2,642 straight (13,627 mm) / 507 curved (1,181 mm); text 187 rings, 1,177 straight (2,411 mm) / 353 curved (899 mm); tb 22 rings, 173 straight (377 mm) / 42 curved (107 mm)",
+  "- **Centre lines:** 4,361 paths (129 closed); straight 9,761 mm, curved 23.5 mm; horizontal 5,082 mm, vertical 1,984 mm, diagonal 2,695 mm",
+  "- **Circles and arcs:** 1 circles, 4 arcs; largest r 1.7 @ (531.5, 323.2)",
+  "- **Closed boxes:** 32 (2 in the title block); named: MF82-4 DA SUB PANEL; 82-03-035; CojeV48?",
+  "- **Words (OCR):** 20 in 17 lines: Punc · FLACES · FCFRT · 0220 · MATERIAL: ALUM ALLOY 0.050 THICK: · FINISH: SAND · TEXTURED GREY TEXCOTE VNYL; · GRIT AND PAINT · (MEDIUM TEXTURE) · WBS · WARD-BECK SYSTEMS · RFVOVF",
+  "- **Title block:** (685, 48)–(856, 81) mm: WBS · WARD-BECK SYSTEMS"
+ ]
+}

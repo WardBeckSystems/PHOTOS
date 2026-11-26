@@ -1,0 +1,132 @@
+{
+ "drawing": "PHOTOS/Drawings/1988 - 8224-03-004 - END CAP - DRN DS - ISS 1.png",
+ "version": 1,
+ "trace": "_traces/c7aa97909dcf729a.svg",
+ "sheet": {
+  "number": "B 8224-03-004",
+  "title": "END CAP",
+  "dtype": "03",
+  "type": "mechanical",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 10.5, 431.7, 297.9],
+ "outlines": {
+  "line": {"rings": 130, "straight": {"n": 2199, "mm": 8190.8}, "curved": {"n": 217, "mm": 303.1}},
+  "text": {"rings": 407, "straight": {"n": 2730, "mm": 3221.8}, "curved": {"n": 868, "mm": 1274.7}},
+  "tb": {"rings": 3, "straight": {"n": 83, "mm": 206.8}, "curved": {"n": 1, "mm": 1.6}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 1034, "straight": {"n": 1104, "mm": 3388.1}, "curved": {"n": 10, "mm": 10.3}},
+   "text": {"paths": 2247, "straight": {"n": 3064, "mm": 2286.7}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 151, "straight": {"n": 167, "mm": 975.1}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 60,
+  "orientation": {"horizontal": {"n": 1107, "mm": 3651.6}, "vertical": {"n": 1087, "mm": 1232.3}, "diagonal": {"n": 2141, "mm": 1766.1}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [3.1, 13.1], "r": 1.7, "kind": "arc", "span": 111, "from": ["centre line"], "start": 325},
+  {"c": [80.4, 82.0], "r": 1.3, "kind": "arc", "span": 141, "from": ["centre line"], "start": 65},
+  {"c": [86.2, 122.7], "r": 1.1, "kind": "arc", "span": 233, "from": ["centre line"], "start": 141}
+ ],
+ "boxes": [
+  {"mm": [195.2, 155.7, 351.9, 169.5], "w": 156.7, "h": 13.8, "from": "ring"},
+  {"mm": [195.2, 141.9, 352.3, 155.7], "w": 157.1, "h": 13.8, "from": "ring"},
+  {"mm": [195.4, 133.2, 352.3, 141.8], "w": 156.9, "h": 8.7, "from": "ring"},
+  {"mm": [315.6, 77.1, 403.1, 83.3], "w": 87.4, "h": 6.2, "from": "ring", "words": ["REVSION"], "in_title_block": true},
+  {"mm": [303.3, 77.3, 315.2, 83.1], "w": 11.9, "h": 5.8, "from": "ring", "words": ["DATE"], "in_title_block": true},
+  {"mm": [259.5, 58.6, 413.2, 76.6], "w": 153.7, "h": 18.1, "from": "ring", "words": ["WARD-BECK", "SYSTEMS", "WBS"], "in_title_block": true},
+  {"mm": [259.5, 52.2, 295.1, 58.3], "w": 35.6, "h": 6.0, "from": "ring", "words": ["10/88", "DRN: D.S:"], "in_title_block": true},
+  {"mm": [295.6, 32.6, 413.2, 58.1], "w": 117.7, "h": 25.5, "from": "ring", "words": ["END", "CAP"], "in_title_block": true},
+  {"mm": [259.5, 45.8, 295.1, 51.8], "w": 35.6, "h": 6.0, "from": "ring", "words": ["ENG."], "in_title_block": true},
+  {"mm": [259.5, 39.3, 295.1, 45.3], "w": 35.6, "h": 6.0, "from": "ring", "words": ["CKD. Ge€", "\"eb"], "in_title_block": true},
+  {"mm": [259.5, 32.6, 295.1, 38.9], "w": 35.6, "h": 6.3, "from": "ring", "words": ["APP"], "in_title_block": true},
+  {"mm": [278.1, 26.3, 313.9, 32.0], "w": 35.8, "h": 5.6, "from": "ring", "words": ["DISC NO:", "256"], "in_title_block": true},
+  {"mm": [314.4, 19.9, 325.1, 32.0], "w": 10.8, "h": 12.1, "from": "ring"},
+  {"mm": [325.6, 19.6, 397.3, 32.0], "w": 71.7, "h": 12.4, "from": "ring", "words": ["8224-03-004"]},
+  {"mm": [397.7, 19.6, 413.2, 32.0], "w": 15.5, "h": 12.3, "from": "ring", "words": ["ISSUE"]},
+  {"mm": [277.9, 19.9, 313.9, 25.9], "w": 36.1, "h": 6.0, "from": "ring", "words": ["CODE: 8224M04"]}
+ ],
+ "text": {
+  "words": 52,
+  "lines": [
+   {"mm": [267.9, 199.3, 279.8, 204.8], "text": "6.000"},
+   {"mm": [94.8, 194.3, 106.0, 198.6], "text": "0.186"},
+   {"mm": [68.9, 185.7, 81.8, 191.2], "text": "0.376"},
+   {"mm": [175.7, 187.8, 188.0, 192.6], "text": "0.375"},
+   {"mm": [267.9, 187.8, 279.8, 192.2], "text": "5.250"},
+   {"mm": [122.2, 181.4, 134.7, 185.7], "text": "0.344"},
+   {"mm": [136.2, 181.4, 143.8, 186.2], "text": "TYP"},
+   {"mm": [374.4, 181.4, 386.2, 185.7], "text": "0.224"},
+   {"mm": [58.5, 164.7, 70.4, 169.0], "text": "0.875"},
+   {"mm": [127.6, 153.3, 139.5, 158.8], "text": "1.750"},
+   {"mm": [363.6, 153.3, 375.5, 158.1], "text": "1.302"},
+   {"mm": [218.3, 116.2, 229.7, 120.5], "text": "0.140"},
+   {"mm": [240.9, 116.2, 257.8, 121.0], "text": "PLACES"},
+   {"mm": [78.8, 92.6, 97.6, 99.1], "text": "NQIES:"},
+   {"mm": [84.4, 83.8, 126.5, 88.6], "text": "REMOVE ALL BURRS"},
+   {"mm": [128.2, 83.8, 167.5, 89.3], "text": "AND SHARP EDGES"},
+   {"mm": [86.1, 79.2, 179.0, 84.0], "text": "TOL TO BE XXX +0.015_ XXXX 10.005"},
+   {"mm": [79.7, 75.1, 154.6, 79.9], "text": "3. MATL: ALUM ALLOY 0.064 THICK"},
+   {"mm": [291.2, 77.3, 315.0, 82.1], "text": "ISSUE DATE"},
+   {"mm": [348.9, 77.7, 367.9, 82.5], "text": "REVSION"},
+   {"mm": [403.9, 77.7, 412.6, 82.0], "text": "APP"},
+   {"mm": [85.5, 70.2, 100.2, 74.5], "text": "FINISH:"},
+   {"mm": [102.3, 70.2, 188.7, 75.7], "text": "SAND =12 GEIT AND PAINT TeTuRE"},
+   {"mm": [102.8, 65.8, 117.4, 70.2], "text": "BLAcE"},
+   {"mm": [170.3, 65.8, 184.4, 70.2], "text": "GLCk"},
+   {"mm": [269.9, 62.8, 302.7, 71.5], "text": "WBS"},
+   {"mm": [317.4, 63.5, 407.2, 72.1], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [259.9, 52.9, 278.3, 57.2], "text": "DRN: D.S:"},
+   {"mm": [280.5, 52.5, 293.8, 57.3], "text": "10/88"},
+   {"mm": [259.3, 46.4, 268.6, 51.2], "text": "ENG."},
+   {"mm": [259.1, 37.6, 295.1, 45.6], "text": "CKD. Ge€ \"eb"},
+   {"mm": [340.5, 38.6, 374.6, 46.8], "text": "END CAP"},
+   {"mm": [259.3, 33.5, 268.6, 38.3], "text": "APP"},
+   {"mm": [262.1, 26.3, 307.9, 31.8], "text": "SCALE DISC NO: 256"},
+   {"mm": [399.2, 27.6, 411.5, 32.0], "text": "ISSUE"},
+   {"mm": [263.0, 20.3, 311.1, 27.3], "text": "1:1 CODE: 8224M04"},
+   {"mm": [329.2, 21.4, 382.1, 29.1], "text": "8224-03-004"}
+  ],
+  "scale": "DISC NO: 256"
+ },
+ "title_block": {
+  "mm": [250.4, 20.9, 421.3, 88.2],
+  "from": "title-block words (training set)",
+  "text": [
+   "ISSUE DATE",
+   "REVSION",
+   "APP",
+   "WBS",
+   "WARD-BECK SYSTEMS",
+   "DRN: D.S:",
+   "10/88",
+   "ENG.",
+   "CKD. Ge€ \"eb",
+   "END CAP",
+   "APP",
+   "SCALE DISC NO: 256",
+   "ISSUE",
+   "1:1 CODE: 8224M04",
+   "8224-03-004"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** mechanical B 8224-03-004, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px); scale DISC NO: 256",
+  "- **Ink extent:** 0–432 mm across, 10–298 mm up",
+  "- **Outlines:** line 130 rings, 2,199 straight (8,191 mm) / 217 curved (303 mm); text 407 rings, 2,730 straight (3,222 mm) / 868 curved (1,275 mm); tb 3 rings, 83 straight (207 mm) / 1 curved (1.6 mm)",
+  "- **Centre lines:** 3,432 paths (60 closed); straight 6,650 mm, curved 10.3 mm; horizontal 3,652 mm, vertical 1,232 mm, diagonal 1,766 mm",
+  "- **Circles and arcs:** 0 circles, 3 arcs",
+  "- **Closed boxes:** 16 (9 in the title block); named: 8224-03-004; ISSUE; CODE: 8224M04",
+  "- **Words (OCR):** 52 in 37 lines: 6.000 · 0.186 · 0.376 · 0.375 · 5.250 · 0.344 · TYP · 0.224 · 0.875 · 1.750 · 1.302 · 0.140",
+  "- **Title block:** (250, 21)–(421, 88) mm: ISSUE DATE · REVSION · APP · WBS · WARD-BECK SYSTEMS · DRN: D.S: · 10/88 · ENG. · CKD. Ge€ \"eb · END CAP · APP · SCALE DISC NO: 256 · ISSUE · 1:1 CODE: 8224M04 · 8224-03-004"
+ ]
+}

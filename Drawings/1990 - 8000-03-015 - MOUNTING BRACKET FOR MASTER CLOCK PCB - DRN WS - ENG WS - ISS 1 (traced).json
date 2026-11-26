@@ -1,0 +1,138 @@
+{
+ "drawing": "PHOTOS/Drawings/1990 - 8000-03-015 - MOUNTING BRACKET FOR MASTER CLOCK PCB - DRN WS - ENG WS - ISS 1.png",
+ "version": 1,
+ "trace": "_traces/9a18e74f2a498947.svg",
+ "sheet": {
+  "number": "B 8000-03-015",
+  "title": "MOUNTING BRACKET FOR MASTER CLOCK PCB",
+  "dtype": "03",
+  "type": "mechanical",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.6, 7.1, 431.8, 299.9],
+ "outlines": {
+  "line": {"rings": 84, "straight": {"n": 1389, "mm": 5212.8}, "curved": {"n": 119, "mm": 170.6}},
+  "text": {"rings": 404, "straight": {"n": 2493, "mm": 3301.3}, "curved": {"n": 853, "mm": 1282.4}},
+  "tb": {"rings": 4, "straight": {"n": 98, "mm": 216.1}, "curved": {"n": 3, "mm": 5.0}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 529, "straight": {"n": 604, "mm": 1698.9}, "curved": {"n": 14, "mm": 17.1}},
+   "text": {"paths": 1657, "straight": {"n": 2501, "mm": 2227.7}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 165, "straight": {"n": 183, "mm": 1103.4}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 65,
+  "orientation": {"horizontal": {"n": 765, "mm": 2282.4}, "vertical": {"n": 868, "mm": 1214.1}, "diagonal": {"n": 1655, "mm": 1533.4}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [199.3, 199.9], "r": 2.8, "kind": "arc", "span": 99, "from": ["centre line"], "start": 4},
+  {"c": [198.6, 200.6], "r": 2.4, "kind": "arc", "span": 90, "from": ["centre line"], "start": 180},
+  {"c": [129.9, 201.3], "r": 2.2, "kind": "arc", "span": 97, "from": ["centre line"], "start": 273},
+  {"c": [118.0, 99.3], "r": 1.3, "kind": "arc", "span": 223, "from": ["centre line"], "start": 319}
+ ],
+ "boxes": [
+  {"mm": [114.9, 192.6, 117.2, 210.5], "w": 2.4, "h": 17.9, "from": "ring"},
+  {"mm": [117.4, 192.2, 141.0, 210.5], "w": 23.5, "h": 18.4, "from": "ring"},
+  {"mm": [188.0, 190.0, 249.6, 209.6], "w": 61.5, "h": 19.6, "from": "ring"},
+  {"mm": [188.5, 190.4, 246.8, 209.2], "w": 58.3, "h": 18.8, "from": "ring"},
+  {"mm": [247.0, 190.4, 249.1, 208.3], "w": 2.2, "h": 17.9, "from": "ring"},
+  {"mm": [299.9, 82.5, 312.2, 88.7], "w": 12.3, "h": 6.3, "from": "ring", "words": ["ISSUEI DATE"], "in_title_block": true},
+  {"mm": [312.6, 82.3, 324.5, 88.5], "w": 11.9, "h": 6.3, "from": "ring", "in_title_block": true},
+  {"mm": [412.8, 80.7, 422.9, 87.0], "w": 10.1, "h": 6.3, "from": "ring", "words": ["APP"], "in_title_block": true},
+  {"mm": [268.1, 57.9, 304.0, 64.3], "w": 35.8, "h": 6.5, "from": "ring", "words": ["DRN:", "WS 11/90"], "in_title_block": true},
+  {
+   "mm": [304.0, 36.1, 422.3, 63.7],
+   "w": 118.3,
+   "h": 27.6,
+   "from": "ring",
+   "words": ["MOUNTING", "BRACKET", "FOR", "MASTER", "CLOCK", "PCB"],
+   "in_title_block": true
+  },
+  {"mm": [267.9, 51.2, 304.0, 57.9], "w": 36.1, "h": 6.7, "from": "ring", "words": ["ENG_", "WS 11/90"], "in_title_block": true},
+  {"mm": [267.9, 44.7, 303.8, 51.4], "w": 35.8, "h": 6.7, "from": "ring", "words": ["CKD_"], "in_title_block": true},
+  {"mm": [267.7, 38.0, 303.8, 44.9], "w": 36.1, "h": 6.9, "from": "ring", "words": ["APP"], "in_title_block": true},
+  {"mm": [267.5, 25.5, 286.1, 38.2], "w": 18.6, "h": 12.7, "from": "ring", "words": ["SCALE"], "in_title_block": true},
+  {"mm": [286.3, 31.5, 322.6, 38.0], "w": 36.3, "h": 6.5, "from": "ring", "words": ["DISC NO:", "256"], "in_title_block": true},
+  {"mm": [322.8, 24.6, 333.6, 37.4], "w": 10.8, "h": 12.7, "from": "ring", "in_title_block": true},
+  {"mm": [333.8, 23.5, 405.7, 37.1], "w": 71.9, "h": 13.6, "from": "ring", "words": ["8000-03-015"]},
+  {"mm": [405.9, 23.1, 421.9, 36.1], "w": 16.0, "h": 13.0, "from": "ring", "words": ["ISSUE"]},
+  {"mm": [286.3, 24.8, 322.3, 31.5], "w": 36.1, "h": 6.7, "from": "ring", "words": ["CODE: 800OM15"], "in_title_block": true}
+ ],
+ "text": {
+  "words": 46,
+  "lines": [
+   {"mm": [146.6, 217.0, 159.6, 222.5], "text": "0.200"},
+   {"mm": [205.3, 216.5, 217.2, 220.9], "text": "0.200"},
+   {"mm": [89.4, 199.3, 102.3, 204.8], "text": "0.350"},
+   {"mm": [100.6, 194.3, 112.5, 199.8], "text": "0.175"},
+   {"mm": [174.7, 193.9, 185.9, 198.2], "text": "0.175"},
+   {"mm": [153.5, 169.5, 176.2, 174.3], "text": "TAP 4-40,"},
+   {"mm": [177.9, 169.0, 194.5, 174.6], "text": "2 PLC'S,"},
+   {"mm": [255.6, 161.5, 267.5, 165.8], "text": "0.500"},
+   {"mm": [212.4, 139.9, 223.2, 144.2], "text": "1.160"},
+   {"mm": [69.5, 115.3, 87.9, 121.8], "text": "NOTES:"},
+   {"mm": [75.3, 104.7, 158.5, 111.3], "text": "REMOVE ALL BURRS AND SHARP EDGES"},
+   {"mm": [70.0, 101.0, 115.3, 107.0], "text": "2.0 TOLERANCES: XXX"},
+   {"mm": [127.6, 100.4, 158.5, 105.4], "text": "0.015 XXXX"},
+   {"mm": [170.8, 100.0, 183.3, 104.8], "text": "0.005."},
+   {"mm": [75.8, 97.2, 89.4, 101.5], "text": "MATL:"},
+   {"mm": [91.5, 96.7, 114.2, 102.2], "text": "0.047 THK:"},
+   {"mm": [75.8, 92.4, 116.8, 97.9], "text": "FINISH:   ZINC PLATE_"},
+   {"mm": [300.3, 82.7, 324.1, 87.5], "text": "ISSUEI DATE"},
+   {"mm": [358.6, 82.0, 377.6, 86.8], "text": "REVISION"},
+   {"mm": [413.7, 81.6, 421.9, 85.9], "text": "APP"},
+   {"mm": [278.5, 68.9, 312.0, 77.5], "text": "WBS"},
+   {"mm": [326.2, 67.8, 416.5, 77.6], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [267.9, 58.3, 302.5, 64.2], "text": "DRN: WS 11/90"},
+   {"mm": [267.9, 51.8, 302.5, 57.3], "text": "ENG_ WS 11/90"},
+   {"mm": [325.6, 50.5, 399.4, 59.8], "text": "MOUNTING BRACKET"},
+   {"mm": [267.9, 46.0, 277.2, 50.8], "text": "CKD_"},
+   {"mm": [315.6, 42.3, 408.5, 52.2], "text": "FOR MASTER CLOCK PCB"},
+   {"mm": [267.9, 39.5, 277.2, 44.3], "text": "APP"},
+   {"mm": [270.7, 31.7, 318.2, 37.4], "text": "SCALE DISC NO: 256"},
+   {"mm": [407.2, 30.9, 419.7, 36.4], "text": "ISSUE"},
+   {"mm": [286.1, 25.0, 319.5, 31.5], "text": "CODE: 800OM15"},
+   {"mm": [342.0, 24.6, 394.7, 33.0], "text": "8000-03-015"}
+  ],
+  "scale": "DISC NO: 256"
+ },
+ "title_block": {
+  "mm": [259.3, 24.7, 430.5, 93.6],
+  "from": "title-block words (training set)",
+  "text": [
+   "ISSUEI DATE",
+   "REVISION",
+   "APP",
+   "WBS",
+   "WARD-BECK SYSTEMS",
+   "DRN: WS 11/90",
+   "ENG_ WS 11/90",
+   "MOUNTING BRACKET",
+   "CKD_",
+   "FOR MASTER CLOCK PCB",
+   "APP",
+   "SCALE DISC NO: 256",
+   "ISSUE",
+   "CODE: 800OM15",
+   "8000-03-015"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** mechanical B 8000-03-015, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px); scale DISC NO: 256",
+  "- **Ink extent:** 1–432 mm across, 7–300 mm up",
+  "- **Outlines:** line 84 rings, 1,389 straight (5,213 mm) / 119 curved (171 mm); text 404 rings, 2,493 straight (3,301 mm) / 853 curved (1,282 mm); tb 4 rings, 98 straight (216 mm) / 3 curved (5.0 mm)",
+  "- **Centre lines:** 2,351 paths (65 closed); straight 5,030 mm, curved 17.1 mm; horizontal 2,282 mm, vertical 1,214 mm, diagonal 1,533 mm",
+  "- **Circles and arcs:** 0 circles, 4 arcs",
+  "- **Closed boxes:** 19 (12 in the title block); named: 8000-03-015; ISSUE",
+  "- **Words (OCR):** 46 in 32 lines: 0.200 · 0.200 · 0.350 · 0.175 · 0.175 · TAP 4-40, · 2 PLC'S, · 0.500 · 1.160 · NOTES: · REMOVE ALL BURRS AND SHARP EDGES · 2.0 TOLERANCES: XXX",
+  "- **Title block:** (259, 25)–(430, 94) mm: ISSUEI DATE · REVISION · APP · WBS · WARD-BECK SYSTEMS · DRN: WS 11/90 · ENG_ WS 11/90 · MOUNTING BRACKET · CKD_ · FOR MASTER CLOCK PCB · APP · SCALE DISC NO: 256 · ISSUE · CODE: 800OM15 · 8000-03-015"
+ ]
+}

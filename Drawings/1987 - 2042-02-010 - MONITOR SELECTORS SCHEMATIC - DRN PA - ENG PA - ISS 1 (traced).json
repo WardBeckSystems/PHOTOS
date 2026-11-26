@@ -1,0 +1,76 @@
+{
+ "drawing": "PHOTOS/Drawings/1987 - 2042-02-010 - MONITOR SELECTORS SCHEMATIC - DRN PA - ENG PA - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/1d754f83c4b76c5d.svg",
+ "sheet": {
+  "number": "LB 2042-02-010",
+  "title": "MONITOR SELECTORS / SCHEMATIC",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 180],
+  "mm": [431.8, 38.9],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [128.5, 7.0, 422.3, 38.9],
+ "outlines": {
+  "line": {"rings": 122, "straight": {"n": 946, "mm": 2006.3}, "curved": {"n": 226, "mm": 271.9}},
+  "text": {"rings": 39, "straight": {"n": 240, "mm": 292.4}, "curved": {"n": 87, "mm": 117.6}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 1170, "straight": {"n": 1336, "mm": 1205.7}, "curved": {"n": 24, "mm": 23.2}},
+   "text": {"paths": 191, "straight": {"n": 276, "mm": 201.4}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 27,
+  "orientation": {"horizontal": {"n": 447, "mm": 652.3}, "vertical": {"n": 413, "mm": 323.3}, "diagonal": {"n": 752, "mm": 431.6}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [405.1, 22.1], "r": 1.2, "kind": "arc", "span": 212, "from": ["centre line"], "start": 303},
+  {"c": [400.8, 22.1], "r": 1.2, "kind": "arc", "span": 225, "from": ["centre line"], "start": 318},
+  {"c": [378.1, 22.1], "r": 1.1, "kind": "circle", "span": 293, "from": ["centre line"]},
+  {"c": [409.7, 22.4], "r": 0.8, "kind": "arc", "span": 255, "from": ["centre line"], "start": 196},
+  {"c": [376.6, 10.5], "r": 0.8, "kind": "arc", "span": 204, "from": ["centre line"], "start": 192},
+  {"c": [387.8, 22.7], "r": 0.8, "kind": "arc", "span": 168, "from": ["centre line"], "start": 129}
+ ],
+ "boxes": [
+  {"mm": [368.3, 35.8, 373.9, 38.6], "w": 5.6, "h": 2.8, "from": "ring"},
+  {"mm": [374.4, 35.8, 416.7, 38.6], "w": 42.3, "h": 2.8, "from": "ring"},
+  {"mm": [347.0, 26.8, 421.7, 35.5], "w": 74.7, "h": 8.7, "from": "ring"},
+  {"mm": [347.0, 23.5, 364.2, 26.3], "w": 17.3, "h": 2.8, "from": "ring"},
+  {"mm": [364.4, 13.8, 421.7, 26.3], "w": 57.2, "h": 12.5, "from": "ring"},
+  {"mm": [347.0, 20.5, 364.2, 23.3], "w": 17.3, "h": 2.8, "from": "ring"},
+  {"mm": [347.0, 17.3, 364.2, 20.1], "w": 17.3, "h": 2.8, "from": "ring"},
+  {"mm": [347.0, 14.0, 364.2, 17.1], "w": 17.3, "h": 3.0, "from": "ring"},
+  {"mm": [379.1, 7.6, 413.9, 13.7], "w": 34.8, "h": 6.1, "from": "ring"},
+  {"mm": [356.0, 10.8, 373.3, 13.6], "w": 17.3, "h": 2.8, "from": "ring"},
+  {"mm": [373.7, 7.6, 378.7, 13.6], "w": 5.0, "h": 6.0, "from": "ring"},
+  {"mm": [356.0, 7.8, 373.3, 10.6], "w": 17.3, "h": 2.8, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 3,
+  "wire_runs": 88,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 183.7, "runs": 26, "ends": 8, "bbox": [346.5, 7.8, 421.4, 35.8], "labels": []},
+   {"mm": 56.6, "runs": 9, "ends": 5, "bbox": [128.5, 19.0, 145.1, 38.6], "labels": []},
+   {"mm": 56.2, "runs": 9, "ends": 5, "bbox": [256.1, 19.2, 272.7, 38.9], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic LB 2042-02-010, size B (assumed) 432 × 39 mm, 2000 × 180 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 128–422 mm across, 7–39 mm up",
+  "- **Outlines:** line 122 rings, 946 straight (2,006 mm) / 226 curved (272 mm); text 39 rings, 240 straight (292 mm) / 87 curved (118 mm)",
+  "- **Centre lines:** 1,361 paths (27 closed); straight 1,407 mm, curved 23.2 mm; horizontal 652 mm, vertical 323 mm, diagonal 432 mm",
+  "- **Circles and arcs:** 1 circles, 5 arcs; largest r 1.1 @ (378.1, 22.1)",
+  "- **Closed boxes:** 12",
+  "- **Wiring (first pass):** 3 connected wire groups from 88 runs"
+ ]
+}

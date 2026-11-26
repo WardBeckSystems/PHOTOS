@@ -1,0 +1,96 @@
+{
+ "drawing": "PHOTOS/Drawings/19xx - 14-066-02-002 - SA14-066A B C OUTPUT SPLITTER NETWORKS SCHEMATIC - ISS 2.jpg",
+ "version": 1,
+ "trace": "_traces/8806abeef2383271.svg",
+ "sheet": {
+  "number": "B 14-066-02-002",
+  "title": "SA14-066A/B/C OUTPUT SPLITTER NETWORKS / SCHEMATIC",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [1568, 2000],
+  "mm": [338.5, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 3.5, 338.2, 430.9],
+ "outlines": {
+  "line": {"rings": 159, "straight": {"n": 1920, "mm": 1482.3}, "curved": {"n": 372, "mm": 383.0}},
+  "text": {"rings": 417, "straight": {"n": 3471, "mm": 4035.0}, "curved": {"n": 989, "mm": 1591.4}},
+  "tb": {"rings": 2, "straight": {"n": 77, "mm": 147.5}, "curved": {"n": 4, "mm": 10.1}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 6219, "straight": {"n": 6307, "mm": 2053.8}, "curved": {"n": 17, "mm": 19.2}},
+   "text": {"paths": 1958, "straight": {"n": 2902, "mm": 2612.1}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 1, "straight": {"n": 13, "mm": 77.3}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 84,
+  "orientation": {"horizontal": {"n": 2272, "mm": 1103.7}, "vertical": {"n": 2332, "mm": 964.7}, "diagonal": {"n": 4618, "mm": 2674.8}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [22.3, 177.5], "r": 2.5, "kind": "arc", "span": 101, "from": ["centre line"], "start": 91},
+  {"c": [2.3, 231.3], "r": 1.6, "kind": "arc", "span": 176, "from": ["centre line"], "start": 272},
+  {"c": [2.4, 211.8], "r": 1.6, "kind": "arc", "span": 161, "from": ["centre line"], "start": 260},
+  {"c": [0.8, 203.1], "r": 1.0, "kind": "arc", "span": 218, "from": ["centre line"], "start": 63},
+  {"c": [0.9, 204.7], "r": 0.8, "kind": "arc", "span": 187, "from": ["centre line"], "start": 127}
+ ],
+ "boxes": [],
+ "text": {
+  "words": 36,
+  "lines": [
+   {"mm": [41.2, 360.8, 65.2, 369.2], "text": "NQTES:"},
+   {"mm": [52.2, 348.0, 65.6, 354.5], "text": "ALL"},
+   {"mm": [68.4, 348.0, 119.8, 355.0], "text": "RESISTORS ARE"},
+   {"mm": [123.5, 347.6, 153.3, 355.3], "text": "1/2w 576 ."},
+   {"mm": [52.0, 334.6, 110.1, 342.3], "text": "LAST COMPONENT"},
+   {"mm": [113.3, 334.6, 174.7, 341.8], "text": "DESIGNAT ION: RL."},
+   {"mm": [52.9, 321.3, 145.7, 328.2], "text": "SA1L-O66A usES COMPONENT"},
+   {"mm": [148.3, 321.7, 174.2, 328.6], "text": "LAYoUT"},
+   {"mm": [177.0, 321.7, 226.5, 328.9], "text": "814-066-06-002"},
+   {"mm": [52.9, 314.8, 104.7, 321.7], "text": "SA1L-0663 USES"},
+   {"mm": [106.9, 314.8, 173.8, 321.7], "text": "COMPONENT LAYOUT"},
+   {"mm": [177.0, 315.2, 228.2, 322.2], "text": "814-066-06-003."},
+   {"mm": [52.9, 307.7, 85.7, 314.6], "text": "SA14-O66C"},
+   {"mm": [88.5, 308.3, 145.5, 314.8], "text": "USES COMPONENT"},
+   {"mm": [149.0, 308.3, 227.1, 315.3], "text": "LAYOUT 814-066-06-004 _"},
+   {"mm": [35.0, 209.4, 81.0, 215.9], "text": "To AMPHENOL"},
+   {"mm": [42.3, 202.9, 73.6, 209.4], "text": "26-159-16"},
+   {"mm": [39.9, 196.0, 77.1, 203.0], "text": "CONNECTOR"},
+   {"mm": [205.5, 62.6, 231.9, 69.6], "text": "WBS"},
+   {"mm": [238.4, 63.0, 319.3, 71.2], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [231.0, 47.9, 289.7, 56.3], "text": "SA14-066A/BIC"},
+   {"mm": [205.3, 39.1, 314.8, 49.6], "text": "Output SPLITTER NETWORKS"},
+   {"mm": [240.1, 32.0, 280.5, 39.4], "text": "SCHEMATIC"},
+   {"mm": [303.8, 21.6, 323.2, 28.5], "text": "ISS.2"},
+   {"mm": [210.5, 19.4, 269.2, 27.1], "text": "14-066-02-002"}
+  ]
+ },
+ "title_block": {"mm": [198.8, 54.0, 326.1, 79.9], "from": "title-block words (training set)", "text": ["WBS", "WARD-BECK SYSTEMS"]},
+ "dots": [],
+ "nets": {
+  "groups": 4,
+  "wire_runs": 29,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 17.9, "runs": 2, "ends": 2, "bbox": [6.5, 177.0, 24.4, 177.7], "labels": []},
+   {"mm": 17.9, "runs": 1, "ends": 2, "bbox": [6.5, 217.2, 24.4, 217.6], "labels": []},
+   {"mm": 17.1, "runs": 2, "ends": 2, "bbox": [6.7, 237.1, 24.2, 237.5], "labels": []},
+   {"mm": 11.0, "runs": 1, "ends": 2, "bbox": [13.8, 197.5, 24.8, 197.5], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic B 14-066-02-002, size B 338 × 432 mm, 1568 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–338 mm across, 4–431 mm up",
+  "- **Outlines:** line 159 rings, 1,920 straight (1,482 mm) / 372 curved (383 mm); text 417 rings, 3,471 straight (4,035 mm) / 989 curved (1,591 mm); tb 2 rings, 77 straight (148 mm) / 4 curved (10.1 mm)",
+  "- **Centre lines:** 8,178 paths (84 closed); straight 4,743 mm, curved 19.2 mm; horizontal 1,104 mm, vertical 965 mm, diagonal 2,675 mm",
+  "- **Circles and arcs:** 0 circles, 5 arcs",
+  "- **Words (OCR):** 36 in 25 lines: NQTES: · ALL · RESISTORS ARE · 1/2w 576 . · LAST COMPONENT · DESIGNAT ION: RL. · SA1L-O66A usES COMPONENT · LAYoUT · 814-066-06-002 · SA1L-0663 USES · COMPONENT LAYOUT · 814-066-06-003.",
+  "- **Title block:** (199, 54)–(326, 80) mm: WBS · WARD-BECK SYSTEMS",
+  "- **Wiring (first pass):** 4 connected wire groups from 29 runs"
+ ]
+}

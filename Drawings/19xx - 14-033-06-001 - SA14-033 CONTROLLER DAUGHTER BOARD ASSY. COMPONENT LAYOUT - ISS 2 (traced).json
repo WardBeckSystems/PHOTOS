@@ -1,0 +1,63 @@
+{
+ "drawing": "PHOTOS/Drawings/19xx - 14-033-06-001 - SA14-033 CONTROLLER DAUGHTER BOARD ASSY. COMPONENT LAYOUT - ISS 2.jpg",
+ "version": 1,
+ "trace": "_traces/279b6f9e593acc1d.svg",
+ "sheet": {
+  "number": "B 14-033-06-001",
+  "title": "SA14-033 / CONTROLLER DAUGHTER BOARD ASSY. / COMPONENT LAYOUT",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 90,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.3, 0.2, 431.8, 288.0],
+ "outlines": {
+  "line": {"rings": 1351, "straight": {"n": 10569, "mm": 25088.7}, "curved": {"n": 3331, "mm": 3097.2}},
+  "text": {"rings": 169, "straight": {"n": 1188, "mm": 1032.9}, "curved": {"n": 364, "mm": 391.4}}
+ },
+ "circles": [
+  {"c": [265.7, 207.2], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [187.4, 207.2], "r": 1.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [343.0, 144.9], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [108.5, 207.1], "r": 1.7, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.3},
+  {"c": [68.5, 77.5], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.5},
+  {"c": [202.2, 77.5], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [286.1, 77.7], "r": 1.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4}
+ ],
+ "boxes": [
+  {"mm": [226.9, 172.3, 238.4, 197.3], "w": 11.4, "h": 25.0, "from": "ring"},
+  {"mm": [253.3, 172.3, 264.5, 197.3], "w": 11.2, "h": 25.0, "from": "ring"},
+  {"mm": [201.0, 172.3, 212.0, 197.1], "w": 11.0, "h": 24.8, "from": "ring"},
+  {"mm": [45.8, 163.9, 52.2, 182.2], "w": 6.5, "h": 18.4, "from": "ring"},
+  {"mm": [53.1, 164.5, 61.6, 181.4], "w": 8.5, "h": 16.8, "from": "ring"},
+  {"mm": [250.9, 142.3, 261.9, 159.3], "w": 11.0, "h": 17.1, "from": "ring"},
+  {"mm": [213.1, 146.4, 224.8, 156.5], "w": 11.7, "h": 10.1, "from": "ring"},
+  {"mm": [146.1, 102.8, 165.6, 154.2], "w": 19.5, "h": 51.4, "from": "ring"},
+  {"mm": [148.1, 103.2, 163.7, 153.7], "w": 15.6, "h": 50.5, "from": "ring"},
+  {"mm": [330.5, 139.5, 338.5, 150.1], "w": 8.0, "h": 10.6, "from": "ring"},
+  {"mm": [224.8, 103.0, 243.8, 133.2], "w": 19.0, "h": 30.2, "from": "ring"},
+  {"mm": [172.7, 102.8, 191.7, 133.0], "w": 19.1, "h": 30.2, "from": "ring"},
+  {"mm": [289.5, 117.9, 292.8, 120.0], "w": 3.2, "h": 2.2, "from": "ring"},
+  {"mm": [289.5, 115.3, 292.6, 117.4], "w": 3.1, "h": 2.2, "from": "ring"},
+  {"mm": [80.7, 83.1, 91.8, 100.4], "w": 11.1, "h": 17.3, "from": "ring"},
+  {"mm": [128.2, 76.6, 139.3, 96.5], "w": 11.0, "h": 19.9, "from": "ring"},
+  {"mm": [103.2, 76.6, 114.4, 93.9], "w": 11.2, "h": 17.3, "from": "ring"},
+  {"mm": [172.9, 76.6, 183.9, 93.9], "w": 11.0, "h": 17.3, "from": "ring"},
+  {"mm": [214.4, 76.6, 225.4, 93.9], "w": 11.0, "h": 17.3, "from": "ring"},
+  {"mm": [266.9, 76.9, 278.1, 93.9], "w": 11.2, "h": 17.1, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout B 14-033-06-001, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 90°",
+  "- **Ink extent:** 2–432 mm across, 0–288 mm up",
+  "- **Outlines:** line 1,351 rings, 10,569 straight (25,089 mm) / 3,331 curved (3,097 mm); text 169 rings, 1,188 straight (1,033 mm) / 364 curved (391 mm)",
+  "- **Circles and arcs:** 7 circles, 0 arcs; largest r 1.8 @ (265.7, 207.2), r 1.8 @ (187.4, 207.2), r 1.7 @ (343.0, 144.9), r 1.7 @ (108.5, 207.1)",
+  "- **Closed boxes:** 20"
+ ]
+}
