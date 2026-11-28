@@ -129,3 +129,5 @@ NOTES ALL RESISTORS {W,57 UNLESS OTHERWISE SPECIFIED: 2.CB,C9,C1o SELECTED To Is
  ]
 }
 ```
+
+- **Upgraded:** replaced by the higher-resolution copy `1976 - M460A - 4-110-02-001 - OMPONENT DESICN.jpg` (MODULES.INPUT-PRE-AMPS.M460A-Input-Module), 2026-11-26
